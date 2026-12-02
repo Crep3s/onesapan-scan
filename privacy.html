@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneSapan Scan — Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; color: #1d2433; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 32px; }
+  .muted { color: #5b6475; }
+  hr { border: 0; border-top: 1px solid #dde2ea; margin: 40px 0; }
+  a { color: #1a56db; }
+</style>
+</head>
+<body>
+
+<h1>OneSapan Scan — Privacy Policy</h1>
+<p class="muted">Last updated: December 2, 2026 · <a href="index.html">Home</a> · <a href="#uk">Українською</a></p>
+
+<p>OneSapan Scan is an Android app for warehouse terminals. Pickers scan orders from the SalesDrive CRM, and the app can keep the product catalog, shelf locations and stock counts in a Google Sheet that belongs to the warehouse. This policy explains what data the app accesses and what it does with it.</p>
+
+<h2>Google user data</h2>
+<p>If the warehouse connects a Google Sheet by signing in with a Google account, the app asks for one permission: <b>See, edit, create and delete your Google Sheets spreadsheets</b> (<code>https://www.googleapis.com/auth/spreadsheets</code>).</p>
+<ul>
+  <li>The app uses this access only for the one spreadsheet that the user enters on the «Connection» screen.</li>
+  <li>It <b>reads</b> the product catalog, stock balances, shelf locations and the «Настройки» (settings) sheet.</li>
+  <li>It <b>writes</b> only what the user does in the app: shelf assignments, recount results and box deductions. On the setup screen, it can also add missing sheets and settings rows when the user taps the button to do so.</li>
+  <li>It does not open or read other spreadsheets or Google Drive files, Gmail, contacts or any other Google data.</li>
+  <li>Data from Google Sheets is stored only on the terminal (as a local cache) and in the warehouse's own spreadsheet. It is <b>not sent to the developer</b> or to any third party. It is not sold, and it is not used for advertising.</li>
+  <li>The app stores the email address of the signed-in account on the terminal so that it can show which account is connected.</li>
+</ul>
+<p>The use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>The app also works without Google: in «SalesDrive only» mode it does not use any Google account or Google data.</p>
+
+<h2>SalesDrive</h2>
+<p>The app reads orders from the warehouse's own SalesDrive account using the API key that the warehouse provides. These are order lines, product details, delivery data, and the customer name and phone shown on the order screen. The app writes a scan log back into the order. This data goes only between the terminal and the warehouse's SalesDrive account.</p>
+
+<h2>Data stored on the device</h2>
+<p>The terminal keeps the following on the device:</p>
+<ul>
+  <li>a cache of the catalog;</li>
+  <li>picking progress and the history of recent orders;</li>
+  <li>unsent operations;</li>
+  <li>a local diagnostics log of errors and timings.</li>
+</ul>
+<p>The diagnostics log is not uploaded anywhere. Uninstalling the app deletes all of this data.</p>
+
+<h2>App updates</h2>
+<p>The app checks for new versions and downloads them from the developer's file storage (Supabase Storage). These requests contain no personal data or warehouse data. Like any web request, they reveal the device's IP address to the storage provider.</p>
+
+<h2>Device permissions</h2>
+<ul>
+  <li><b>Bluetooth:</b> connects a barcode scanner.</li>
+  <li><b>Internet:</b> connects to SalesDrive, Google Sheets and the update storage.</li>
+  <li><b>Install packages and notifications:</b> install app updates and show «Updated — tap to open».</li>
+  <li><b>Vibration:</b> gives scan feedback.</li>
+</ul>
+<p>The app does not use the camera, location, microphone or contacts.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:forcoolyman@gmail.com">forcoolyman@gmail.com</a></p>
+
+<hr>
+
+<h1 id="uk">OneSapan Scan — Політика конфіденційності</h1>
+<p class="muted">Оновлено: 2 грудня 2026</p>
+
+<p>OneSapan Scan — Android-застосунок для складських терміналів. Комплектувальники сканують замовлення із CRM SalesDrive. Каталог товарів, полиці й залишки застосунок може вести в Google Таблиці, яка належить складу.</p>
+
+<h2>Дані Google</h2>
+<p>Якщо склад підключає Google Таблицю через вхід у Google-акаунт, застосунок запитує лише доступ до Google Таблиць (<code>https://www.googleapis.com/auth/spreadsheets</code>).</p>
+<ul>
+  <li>Застосунок працює лише з однією таблицею — тією, яку вказали на екрані «Підключення та перевірка».</li>
+  <li>З таблиці застосунок читає каталог, залишки, полиці та аркуш «Настройки».</li>
+  <li>У таблицю застосунок записує лише те, що користувач робить у ньому: призначення полиць, результати переобліку, списання коробок. На екрані підключення він також може додати відсутні аркуші й рядки налаштувань — тільки після натискання відповідної кнопки.</li>
+  <li>Інші таблиці, Google Диск, пошту, контакти й інші дані Google застосунок не відкриває й не читає.</li>
+  <li>Дані з таблиці зберігаються лише на терміналі (як локальна копія) і в самій таблиці складу. Вони <b>не передаються розробнику</b> чи третім особам, не продаються й не використовуються для реклами.</li>
+  <li>На терміналі зберігається email підключеного акаунта — щоб показати, який акаунт підключено.</li>
+</ul>
+<p>Використання даних, отриманих через Google API, відповідає <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, зокрема вимогам Limited Use.</p>
+<p>Застосунок може працювати й без Google: у режимі «Лише SalesDrive» він не використовує жодних даних Google.</p>
+
+<h2>SalesDrive</h2>
+<p>Застосунок читає замовлення з акаунта SalesDrive складу за ключем API, який надає склад: рядки замовлення, дані товарів і доставки, а також ім'я й телефон клієнта на екрані замовлення. Назад у замовлення застосунок записує журнал сканування. Ці дані передаються лише між терміналом і SalesDrive складу.</p>
+
+<h2>Дані на пристрої</h2>
+<p>На терміналі зберігаються:</p>
+<ul>
+  <li>копія каталогу;</li>
+  <li>прогрес збирання та історія останніх замовлень;</li>
+  <li>невідправлені операції;</li>
+  <li>локальний журнал діагностики (помилки та час операцій).</li>
+</ul>
+<p>Журнал діагностики нікуди не надсилається. Видалення застосунку видаляє всі ці дані.</p>
+
+<h2>Оновлення</h2>
+<p>Застосунок перевіряє й завантажує нові версії зі сховища розробника (Supabase Storage). Ці запити не містять персональних даних і даних складу. Як і будь-який запит в інтернеті, вони передають сховищу IP-адресу пристрою.</p>
+
+<h2>Дозволи</h2>
+<ul>
+  <li><b>Bluetooth</b> — для сканера штрихкодів.</li>
+  <li><b>Інтернет</b> — для SalesDrive, Google Таблиць і оновлень.</li>
+  <li><b>Встановлення пакетів і сповіщення</b> — для оновлень застосунку.</li>
+  <li><b>Вібрація</b> — для сигналу сканування.</li>
+</ul>
+<p>Застосунок не використовує камеру, геолокацію, мікрофон чи контакти.</p>
+
+<h2>Контакти</h2>
+<p><a href="mailto:forcoolyman@gmail.com">forcoolyman@gmail.com</a></p>
+
+</body>
+</html>
